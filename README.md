@@ -27,4 +27,4 @@ A brief 1–2 sentence summary of what your hardware and app do together (e.g., 
 3. Enter your ESP32's IP address or cloud credentials to connect.
 
 ## 📸 Screenshots / Wiring Diagram
-*(Optional: Drag and drop an image of your circuit wiring or app interface here)*
+In images folder
